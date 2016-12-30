@@ -1,6 +1,6 @@
-DataShop is a modular scientific data interaction toolkit. Easy-to-write scripts provide all of DataShop's data processing abilities, making DataShop highly extensible and suitable for any data analysis application.  
+DataShop is a modular scientific data interaction toolkit. Easy-to-write [scripts](Script Creation Tutorial) provide all of DataShop's data processing abilities, making DataShop highly extensible and suitable for any data analysis application.  
 
-Specifically, user scripts provide the ability to manage:
+Specifically, scripts provide the ability to manage:
 * Import of files, including automatic import of specific data file types
 * Export of files, to whatever file format the user desires and is capable of writing
 * Data processing and manipulation
