@@ -52,13 +52,17 @@ The following SettingsObject classes are available to user scripts in DataShop:
     Methods:
 
     ```python
-    setMinimum(self, int) #Sets the minimum value
+    setMinimum(self, double) #Sets the minimum value
     ```
 
     ```python
-    setMaximum(self, int) #Sets the maximum value
+    setMaximum(self, double) #Sets the maximum value
     ```
 
     ```python
-    setDefault(self, int) #Sets the default value
+    setDefault(self, double) #Sets the default value
+    ```
+
+    ```python
+    setDecimals(self, int) #Sets the maximum precision (numbers after decimal)
     ```
