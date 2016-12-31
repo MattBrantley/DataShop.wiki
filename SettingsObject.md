@@ -46,21 +46,21 @@ The following SettingsObject classes are available to user scripts in DataShop:
     Constructor:
 
     ```python
-    FloatSettingsObject(minimum=**double, maximum=**double, default=**double, decimals=**int)
+    FloatSettingsObject(minimum=**float, maximum=**float, default=**float, decimals=**int)
     ```
 
     Methods:
 
     ```python
-    setMinimum(self, double) #Sets the minimum value
+    setMinimum(self, float) #Sets the minimum value
     ```
 
     ```python
-    setMaximum(self, double) #Sets the maximum value
+    setMaximum(self, float) #Sets the maximum value
     ```
 
     ```python
-    setDefault(self, double) #Sets the default value
+    setDefault(self, float) #Sets the default value
     ```
 
     ```python
