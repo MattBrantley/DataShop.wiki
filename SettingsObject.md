@@ -4,14 +4,23 @@ The following SettingsObject classes are available to user scripts in DataShop:
 
     Constructor:
 
-        IntegerSettingsObject(minimum=*int*, maximum=*int*, default=*int*)
+    ```python
+    IntegerSettingsObject(minimum=**int, maximum=**int, default=**int)
+    ```
 
     Methods:
 
-        setMinimum(self, int)
 
-        setMaximum(int)
+    ```python
+    setMinimum(self, int) #Sets the minimum value
+    ```
 
-        setDefault(int)
+    ```python
+    setMaximum(int) #Sets the maximum value
+    ```
+
+    ```python
+    setDefault(int) #Sets the default value
+    ```
 
 * **RingSettingsObject:**
