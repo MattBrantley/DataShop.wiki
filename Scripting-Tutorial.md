@@ -3,8 +3,6 @@
 1. Must inherit one of parent script classes and be placed within the appropriate folder for that class.
 2. The class should be named ds_user_script. (this allows additional custom classes to not be parsed by [DataShop's](DataShop, it's Photoshop for your data!) importer)
 
----
-
 Further criteria are defined for each class of of user script:
 
 * **Operation User Scripts:**  
