@@ -3,6 +3,6 @@ The following SettingsObject classes are available to user scripts in DataShop:
 
    Constructor:
 
-        <pre>IntegerSettingsObject(<i>minimum</i>=**int**, </pre>
+        IntegerSettingsObject(minimum=*int*, maximum=*int*, default=*int*)
 
 * **RingSettingsObject:**
