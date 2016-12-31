@@ -27,4 +27,6 @@ Where ['Key1', 'Key2', ..] are strings containing the arbitrary name of the sett
 
 If user settings are defined in the user script, a modal dialog box containing all these settings will appear in DataShop immediately before the script is added to the process queue.
 
-The results of this dialog (or default values if the dialog is skipped) are contained in the Meta dictionary passed to the entry-point function at run time.
+The results of this dialog (or default values if the dialog is skipped) are contained in the Meta dictionary passed to the entry-point function at run time. These can be accessed using:
+
+    val = Meta['Key1']
