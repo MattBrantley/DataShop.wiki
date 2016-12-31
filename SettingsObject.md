@@ -41,7 +41,7 @@ The following SettingsObject classes are available to user scripts in DataShop:
     setDefault(self, int) #Sets the default selection string index
     ```
 
-* **RingSettingsObject:**
+* **FloatSettingsObject:**
 
     Constructor:
 
@@ -65,4 +65,18 @@ The following SettingsObject classes are available to user scripts in DataShop:
 
     ```python
     setDecimals(self, int) #Sets the maximum precision (numbers after decimal)
+    ```
+
+* **BoolSettingsObject:**
+
+    Constructor:
+
+    ```python
+    BoolSettingsObject(default=**bool)
+    ```
+
+    Methods:
+
+    ```python
+    setDefault(self, bool) #Sets the default state (True or False)
     ```
