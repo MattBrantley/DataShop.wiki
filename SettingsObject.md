@@ -16,11 +16,27 @@ The following SettingsObject classes are available to user scripts in DataShop:
     ```
 
     ```python
-    setMaximum(int) #Sets the maximum value
+    setMaximum(self, int) #Sets the maximum value
     ```
 
     ```python
-    setDefault(int) #Sets the default value
+    setDefault(self, int) #Sets the default value
     ```
 
 * **RingSettingsObject:**
+
+    Constructor:
+
+    ```python
+    RingSettingsObject()
+    ```
+
+    Methods:
+
+    ```python
+    addSelection(self, str) #Adds a selection string to menu
+    ```
+
+    ```python
+    setDefault(self, int) #Sets the default selection string index
+    ```
