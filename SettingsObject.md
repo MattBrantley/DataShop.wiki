@@ -8,10 +8,10 @@ The following SettingsObject classes are available to user scripts in DataShop:
 
     Methods:
 
-        setMinimum(*int*)
+        setMinimum(self, int)
 
-        setMaximum(*int*)
+        setMaximum(int)
 
-        setDefault(*int*)
+        setDefault(int)
 
 * **RingSettingsObject:**
